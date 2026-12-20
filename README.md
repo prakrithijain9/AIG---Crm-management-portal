@@ -1,4 +1,4 @@
-# AIG CRM Management Portal
+# AIG CRM Management Portal 
 
 **A full-stack CRM for managing companies, contacts, deals and activities: a Next.js frontend, a FastAPI backend, PostgreSQL, and admin authentication with secure sessions.**
 
